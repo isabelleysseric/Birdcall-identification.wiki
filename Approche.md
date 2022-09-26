@@ -1,3 +1,7 @@
+[Birds-identification](https://github.com/isabelleysseric/Birds-identification) (GitHub)&nbsp; • &nbsp;[Wiki Birds-identification](https://github.com/isabelleysseric/Birds-identification/wiki) (Wiki) 
+<br/>
+<br/>
+
 ## Description
 <p>Nous avions d’abord choisi ce projet puisque nous souhaitions utiliser un réseau de type récurrent (RNN) plutôt qu’un réseau à couches de convolutions (CNN). Nous pensions, à priori, qu’un réseau de type RNN serait adapté au problème puisque les enregistrements sont à la base une donnée séquentielle. Cependant, suite à la lecture de différents articles sur la classification audio, nous remarquons que la technique la plus utilisée est de transformer l’enregistrement en image et d’ensuite classifier les images résultantes à l’aide d’un réseau à couches de convolution.</p><br/>
 <br/>
