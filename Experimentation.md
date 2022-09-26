@@ -27,9 +27,9 @@
 
 <p align="justify">Le modèle le plus performant est le ResNet 34 avec une batch size de 256 et taux d’apprentissage initial de 0.001. L’optimiseur utilisé est Adam. Le taux d’apprentissage adaptatif, le early stopping et le dropout ont tous été utilisés sur ce réseau. L’entraînement s’est terminé après seulement 13 époques. L’accuracy en test obtenu avec ce réseau est de 52.48%.</p><br/>
 <p align="center">
-  <img src="https://github.com/isabelleysseric/Birds-identification/blob/main/images/bird-experimentation.png" />
+  <img src="https://github.com/isabelleysseric/Birds-identification/blob/main/images/bird-validation.png" />
 </p>
-<p align="center">Figure 1: En A, le signal sonore transformé en mel-spectrogram tons gris et en B, les images de ton gris converti en noir et blanc.</p>
+<p align="center">Figure 2: Entraînement du Resnet 34 avec les paramètres d’entraînement spécifié ci-dessus.</p>
 <br/>
 
 <p align="justify">Nous pouvons voir dans cette figure les bénéfices du early stopping qui arrête l’entraînement à l’époque 13. Les poids utilisés pour le test sont ceux de la neuvième époque.</p><br/> 
