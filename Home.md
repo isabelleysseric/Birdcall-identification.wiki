@@ -1,3 +1,9 @@
+# Birds Identification
+
+[Birds-identification](https://github.com/isabelleysseric/Birds-identification) (GitHub)&nbsp; • &nbsp;[Wiki Birds-identification](https://github.com/isabelleysseric/Birds-identification/wiki) (Wiki) 
+<br/>
+<br/>
+
 ## Résumé
 <p align="justify">BirdCLEF 2021, concours Kaggle est une compétition Kaggle[1] qui a pour but de classifier des chants d’oiseaux par espèce. Cette tâche est très complexe en raison des enregistrements très bruités. Nous proposons d’extraire le mel-spectrogramme des fichiers audio et d’utiliser un réseau à couches de convolution afin d’effectuer la classification. Les modèles ResNet semblent les plus prometteurs bien que le pré-entraînement de ces réseaux ne semble pas être bénéfique. Le Resnet 34 obtient une accuracy en test de 52.48%. Ce qui laisse entendre que la tâche est réalisable mais qu’il y a toujours place à amélioration.</p><br/>
 
