@@ -66,10 +66,10 @@ mauvais résultats.</p><br/>
 
 ## Reference
 
-[1] Lien du concour Kaggle organisé par le Laboratoire d’ornithologie de Cornell: https://www.kaggle.com/c/birdclef-2021<br/>
-[2] Pedersen C, Diederich J (2007) Accent classification using support vector machines. In: Annual IEEE/ACIS, international conference on computer and information science, pp 444–449<br/>
-[3] Shegokar P, Sircar P (2016) Continuous wavelet transform based speech emotion recognition. In: International conference on signal processing and communication systems, pp 1–8<br/>
-[4] Han Y, Kim J, Lee K (2017) Deep convolutional neural networks for predominant instrument recognition in polyphonic music. IEEE/ACM Trans Audio Speech Lang Process 25(1):208–221<br/>
-[5] 5Hannun AY, Case C, Casper J, Catanzaro B, Diamos G, Elsen E, Prenger R, Satheesh S, Sengupta S, Coates A, Ng AY (2014) Deep speech: scaling up end-to-end speech recognition<br/>
-[6] Article ”Understanding the Mel Spectrogram” de Leland Roberts, écrit le 5 mars 2020, sur le site Medium.com. Lien: https://medium.com/analytics-vidhya/understanding-the-mel-spectrogram-fca2afa2ce53<br/>
+[1] Lien du concour Kaggle organisé par le Laboratoire d’ornithologie de Cornell: https://www.kaggle.com/c/birdclef-2021<br/><br/>
+[2] Pedersen C, Diederich J (2007) Accent classification using support vector machines. In: Annual IEEE/ACIS, international conference on computer and information science, pp 444–449<br/><br/>
+[3] Shegokar P, Sircar P (2016) Continuous wavelet transform based speech emotion recognition. In: International conference on signal processing and communication systems, pp 1–8<br/><br/>
+[4] Han Y, Kim J, Lee K (2017) Deep convolutional neural networks for predominant instrument recognition in polyphonic music. IEEE/ACM Trans Audio Speech Lang Process 25(1):208–221<br/><br/>
+[5] 5Hannun AY, Case C, Casper J, Catanzaro B, Diamos G, Elsen E, Prenger R, Satheesh S, Sengupta S, Coates A, Ng AY (2014) Deep speech: scaling up end-to-end speech recognition<br/><br/>
+[6] Article ”Understanding the Mel Spectrogram” de Leland Roberts, écrit le 5 mars 2020, sur le site Medium.com. Lien: https://medium.com/analytics-vidhya/understanding-the-mel-spectrogram-fca2afa2ce53<br/><br/>
 
