@@ -11,6 +11,6 @@
 **Dossiers**
 
 * [Approche](https://github.com/isabelleysseric/Birds-identification/wiki/Approche)
-* [Méthodologie](https://github.com/isabelleysseric/Question-Answering/wiki/Methodologie)]
-* [Expérimentation](https://github.com/isabelleysseric/Question-Answering/wiki/Experimentation)
+* [Methodologie](https://github.com/isabelleysseric/Question-Answering/wiki/Methodologie)
+* [Experimentation](https://github.com/isabelleysseric/Question-Answering/wiki/Experimentation)
 
