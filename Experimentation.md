@@ -1,3 +1,7 @@
+[Birds-identification](https://github.com/isabelleysseric/Birds-identification) (GitHub)&nbsp; • &nbsp;[Wiki Birds-identification](https://github.com/isabelleysseric/Birds-identification/wiki) (Wiki) 
+<br/>
+<br/>
+
 ## Introduction
 
 <p align="justify">La section expérimentation explique les différents tests que nous avons effectués. Les paramètres d’entraînement de notre meilleur modèle se trouvent dans la section entraînement et validation de ce rapport.</p><br/>
