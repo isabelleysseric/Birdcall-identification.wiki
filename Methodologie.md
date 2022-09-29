@@ -1,9 +1,10 @@
-[Birds-identification](https://github.com/Birds-identification) (GitHub)
-&nbsp; • &nbsp;[Wiki Image-search-engine](https://github.com/isabelleysseric/Birds-identification/wiki) (Wiki)
+[Birds-identification](https://github.com/isabelleysseric/Birds-identification) (GitHub)
+&nbsp; • &nbsp;[Wiki Birds-identification](https://github.com/isabelleysseric/Birds-identification/wiki) (Wiki)
 &nbsp; • &nbsp;[isabelleysseric.com](https://isabelleysseric.com) (Portfolio)
 &nbsp; • &nbsp;[isabelle-eysseric](https://www.linkedin.com/in/isabelle-eysseric/) (Linkedin)  
 <br/>
 <br/>
+
 
 <p align='justify'>Nous avons d’abord commencé par séparer chacun des fichiers audio en segments de 5 secondes. Nous utilisons une longueur de séquence de 5 secondes puisque la fréquence des chants n’est pas constante et nous voulions nous assurer d’obtenir au moins un chant par séquence. Par la suite, nous avons extrait le mel-spectrogramme des 3 premiers extraits de 5 secondes de chaque fichier audio. Nous nous limitons aux 3 premières séquences en raison du débalancement déjà présent des classes. En effet, en prenant toutes les séquences de 5 secondes contenues dans chacun des fichiers, le nombre d’images pour chacune des classes serait encore plus fortement débalancé. Nous utilisons 20% des fichiers audio comme ensemble de test et le 80% restant comme ensemble l’entraînement. Nous avons ensuite utilisé la classe ImageFolder pour charger nos données lors de l’entraînement du réseau.</p><br/>
 
