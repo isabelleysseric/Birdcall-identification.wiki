@@ -1,11 +1,11 @@
 **Wiki**
 
 * [Home](https://github.com/isabelleysseric/Birds-identification/wiki)
-    * [Résumé](https://github.com/isabelleysseric/Birds-identification/wiki#résumé)
+    * [Résumé](https://github.com/isabelleysseric/Birds-identification/wiki#resume)
     * [Introduction](https://github.com/isabelleysseric/Birds-identification/wiki#introduction)
-    * [État de l’art](https://github.com/isabelleysseric/Birds-identification/wiki#État-de-lart)
+    * [État de l’art](https://github.com/isabelleysseric/Birds-identification/wiki#Etat-de-lart)
     * [Discussion](https://github.com/isabelleysseric/Birds-identification/wiki#discussion)
-    * [Référence](https://github.com/isabelleysseric/Birds-identification/wiki#référence)
+    * [Référence](https://github.com/isabelleysseric/Birds-identification/wiki#references)
 
 
 **Dossiers**
