@@ -16,9 +16,11 @@
 <br/>
 <br/>
 
+
 ## Introduction
 
 ### Présentation du problème
+
 <p align="justify">L’identification des cris oiseaux est une tâche complexe qui relève de la classification audio. Pour ce faire il faut normalement passer par deux étapes : 1) détecter les signaux sonores et 2) les classifier. Cette tâche est rarement simple puisque les fichiers audio sont de nature très bruitées en raison des multiples bruits qui ne sont pas en lien avec ce que nous cherchons à classifier.</p>
 <br/>
 
@@ -40,7 +42,7 @@
 <br/>
 
 
-## État de l'art
+## Etat de l'art
 
 <p align="justify">Plusieurs modèles classiques d’apprentissage automatique ont été utilisés afin d’attaquer la tâche de la classification audio. Par exemple, les machines à vecteurs de support ont été utilisées pour différencier entre deux accents anglais[2] et dans un autre cas pour classifier un enregistrement selon 8 émotions différentes[3]. Cependant, puisque nous cherchons à utiliser l’apprentissage profond afin de résoudre le problème de la classification des chants d’oiseaux, nous nous tournerons davantage vers ces méthodes.</p>
 <br/>
@@ -94,7 +96,7 @@
 <br/>
 
 
-## Reference
+## References
 
 [1] Lien du concour Kaggle organisé par le Laboratoire d’ornithologie de Cornell: https://www.kaggle.com/c/birdclef-2021
 <br/>
