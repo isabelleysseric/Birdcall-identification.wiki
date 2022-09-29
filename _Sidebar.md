@@ -5,6 +5,7 @@
     * [Introduction](https://github.com/isabelleysseric/Birds-identification/wiki#introduction)
     * [État de l’art](https://github.com/isabelleysseric/Birds-identification/wiki#Etat-de-lart)
     * [Discussion](https://github.com/isabelleysseric/Birds-identification/wiki#discussion)
+    * [Conclusion](https://github.com/isabelleysseric/Birds-identification/wiki#conclusion)
     * [Référence](https://github.com/isabelleysseric/Birds-identification/wiki#references)
 
 
