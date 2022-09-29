@@ -98,8 +98,7 @@
 
 ## References
 
-<p align="justify">[1] Lien du concour Kaggle organisé par le Laboratoire d’ornithologie de Cornell: <br/>
-https://www.kaggle.com/c/birdclef-2021</p>
+<p align="justify">[1] Lien du concour Kaggle organisé par le Laboratoire d’ornithologie de Cornell: [https://www.kaggle.com/c/birdclef-2021](https://www.kaggle.com/c/birdclef-2021)</p>
 <br/>
 
 <p align="justify">[2] Pedersen C, Diederich J (2007) Accent classification using support vector machines. In: Annual IEEE/ACIS, international conference on computer and information science, pp 444–449.</p>
@@ -115,7 +114,7 @@ https://www.kaggle.com/c/birdclef-2021</p>
 <br/>
 
 <p align="justify">[6] Article ”Understanding the Mel Spectrogram” de Leland Roberts, écrit le 5 mars 2020, sur le site Medium.com. <br/>
-Lien: https://medium.com/analytics-vidhya/understanding-the-mel-spectrogram-fca2afa2ce53</p>
+Lien: [https://medium.com/analytics-vidhya/understanding-the-mel-spectrogram-fca2afa2ce53](https://medium.com/analytics-vidhya/understanding-the-mel-spectrogram-fca2afa2ce53)</p>
 <br/>
 <br/>
 
