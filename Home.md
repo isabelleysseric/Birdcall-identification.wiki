@@ -98,7 +98,8 @@
 
 ## References
 
-<p align="justify">[1] Lien du concour Kaggle organisé par le Laboratoire d’ornithologie de Cornell:[birdclef-2021](https://www.kaggle.com/c/birdclef-2021)</p>
+<p align="justify">[1] Lien du concour Kaggle organisé par le Laboratoire d’ornithologie de Cornell:
+[<a href="[url](https://www.kaggle.com/c/birdclef-2021)">birdclef-2021</a>]</p>
 <br/>
 
 <p align="justify">[2] Pedersen C, Diederich J (2007) Accent classification using support vector machines. In: Annual IEEE/ACIS, international conference on computer and information science, pp 444–449.</p>
