@@ -114,7 +114,8 @@
 <br/>
 
 <p align="justify">[6] Article ”Understanding the Mel Spectrogram” de Leland Roberts, écrit le 5 mars 2020, sur le site Medium.com. <br/>
-Lien: [Understanding the Mel Spectrogram](https://medium.com/analytics-vidhya/understanding-the-mel-spectrogram-fca2afa2ce53)</p>
+Lien:</p><br/>
+[Understanding the Mel Spectrogram](https://medium.com/analytics-vidhya/understanding-the-mel-spectrogram-fca2afa2ce53)
 <br/>
 <br/>
 
