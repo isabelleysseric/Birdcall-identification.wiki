@@ -1,4 +1,4 @@
-# Birdcall Identification
+# Identification de chants d'oiseaux (Kaggle Competition)<br/>*Analyse, Extraction d'informations d'image spectrogramme*
 <br/>
 <br/>
 
