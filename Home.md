@@ -1,5 +1,6 @@
 <p align="center">
-  <h1>Identification de chants d'oiseaux (Kaggle Competition)<br/>*Analyse, Extraction d'informations d'image spectrogramme*</h1>
+  <h1>Identification de chants d'oiseaux (Kaggle Competition)</h1>
+  <h2>Analyse, Extraction d'informations d'image spectrogramme*</h2>
   <img src="https://github.com/isabelleysseric/Traffic-sign-detector/blob/master/images/traffic_donnees_quebec_images.png" />
 </p>  
 
