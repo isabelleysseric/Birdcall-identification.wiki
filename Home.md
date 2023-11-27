@@ -1,6 +1,7 @@
-# Identification de chants d'oiseaux (Kaggle Competition)<br/>*Analyse, Extraction d'informations d'image spectrogramme*
-<br/>
-<br/>
+<p align="center">
+  <h1>Identification de chants d'oiseaux (Kaggle Competition)<br/>*Analyse, Extraction d'informations d'image spectrogramme*</h1>
+  <img src="https://github.com/isabelleysseric/Traffic-sign-detector/blob/master/images/traffic_donnees_quebec_images.png" />
+</p>  
 
 <p align='center'>
   <a href="https://github.com/isabelleysseric/Birdcall-identification">Birdcall-identification</a> (GitHub)
@@ -9,7 +10,6 @@
   &nbsp; • &nbsp;<a href="https://isabelleysseric.com/">isabelleysseric.com</a> (Portfolio)
   &nbsp; • &nbsp;<a href="https://www.linkedin.com/in/isabelle-eysseric/">isabelle-eysseric</a> (LinkedIn) <br/>
 </p>
-<br/>
 <br/>
 
 
