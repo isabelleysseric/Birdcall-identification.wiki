@@ -1,7 +1,9 @@
 <p align="center">
   <h1>Identification de chants d'oiseaux (Kaggle Competition)<br>
   <i>Analyse, Extraction d'informations d'image spectrogramme</i></h1>
-  <img src="https://github.com/isabelleysseric/Traffic-sign-detector/blob/master/images/traffic_donnees_quebec_images.png" />
+</p>
+<p align="center">
+  <img src="https://github.com/isabelleysseric/Birdcall-identification/blob/main/images/bird-experimentation.png" />
 </p>  
 
 <p align='center'>
