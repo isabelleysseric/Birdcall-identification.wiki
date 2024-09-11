@@ -152,7 +152,7 @@
 
 ## References
 
-<p align="justify">[1] <a href="https://www.kaggle.com/c/birdclef-2021" target="_blank">Birdclef-2021</a></p>, the Kaggle competition organized by the Cornell Ornithology Laboratory.
+<p align="justify">[1] <a href="https://www.kaggle.com/c/birdclef-2021" target="_blank">Birdclef-2021</a>, the Kaggle competition organized by the Cornell Ornithology Laboratory.</p>
 <br/>
 
 <p align="justify">[2] Pedersen C, Diederich J (2007) <a href="https://ieeexplore.ieee.org/document/4276422" target="_blank">Accent classification using support vector machines</a> in Annual IEEE/ACIS, international conference on computer and information science, pp 444–449.</p>
