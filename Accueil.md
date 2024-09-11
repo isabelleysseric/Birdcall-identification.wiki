@@ -1,7 +1,4 @@
-<p align="center">
-  <h1>Identification de chants d'oiseaux (Kaggle Competition)<br>
-  <i>Analyse, Extraction d'informations d'image spectrogramme</i></h1>
-</p>
+<h1 align="center">Identification de chants d'oiseaux (Kaggle Competition)<br><i>Analyse, Extraction d'informations d'image spectrogramme</i></h1>
 <p align="center">
   <img src="https://github.com/isabelleysseric/Birdcall-identification/blob/main/images/bird-experimentation.png" />
 </p>  
