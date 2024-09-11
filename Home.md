@@ -155,16 +155,16 @@
 <p align="justify">[1] Link to the Kaggle competition organized by the Cornell Ornithology Laboratory: <a href="https://www.kaggle.com/c/birdclef-2021" target="_blank">birdclef-2021</a></p>
 <br/>
 
-<p align="justify">[2] Pedersen C, Diederich J (2007) Accent classification using support vector machines. In: Annual IEEE/ACIS, international conference on computer and information science, pp 444–449.</p>
+<p align="justify">[2] Pedersen C, Diederich J (2007) [Accent classification using support vector machines](https://ieeexplore.ieee.org/document/4276422). In: Annual IEEE/ACIS, international conference on computer and information science, pp 444–449.</p>
 <br/>
 
-<p align="justify">[3] Shegokar P, Sircar P (2016) Continuous wavelet transform based speech emotion recognition. In: International conference on signal processing and communication systems, pp 1–8.</p>
+<p align="justify">[3] Shegokar P, Sircar P (2016) [Continuous wavelet transform based speech emotion recognition](https://ieeexplore.ieee.org/document/7843306). In: International conference on signal processing and communication systems, pp 1–8.</p>
 <br/>
 
-<p align="justify">[4] Han Y, Kim J, Lee K (2017) Deep convolutional neural networks for predominant instrument recognition in polyphonic music. IEEE/ACM Trans Audio Speech Lang Process 25(1):208–221.</p>
+<p align="justify">[4] Han Y, Kim J, Lee K (2017) [Deep convolutional neural networks for predominant instrument recognition in polyphonic music](https://arxiv.org/pdf/1605.09507). IEEE/ACM Trans Audio Speech Lang Process 25(1):208–221.</p>
 <br/>
 
-<p align="justify">[5] 5Hannun AY, Case C, Casper J, Catanzaro B, Diamos G, Elsen E, Prenger R, Satheesh S, Sengupta S, Coates A, Ng AY (2014) Deep speech: scaling up end-to-end speech recognition.</p>
+<p align="justify">[5] 5Hannun AY, Case C, Casper J, Catanzaro B, Diamos G, Elsen E, Prenger R, Satheesh S, Sengupta S, Coates A, Ng AY (2014) [Deep speech: scaling up end-to-end speech recognition](https://arxiv.org/abs/1412.5567).</p>
 <br/>
 
 <p align="justify">[6] Article ”Understanding the Mel Spectrogram” from Leland Roberts, written on March 5, 2020, on the Medium.com website. <br/>
