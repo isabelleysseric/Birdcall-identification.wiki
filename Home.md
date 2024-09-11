@@ -1,6 +1,6 @@
 <p align="center">
-  <h1>Identification de chants d'oiseaux (Kaggle Competition)<br>
-  <i>Analyse, Extraction d'informations d'image spectrogramme</i></h1>
+  <h1>Identification of bird songs (Kaggle Competition)<br>
+  <i>Analysis, Extraction of spectrogram image information</i></h1>
 </p>
 <p align="center">
   <img src="https://github.com/isabelleysseric/Birdcall-identification/blob/main/images/bird-experimentation.png" />
@@ -56,7 +56,7 @@
 <br/>
 
 
-## Equipe
+## Team
 - [Isabelle Eysseric](https://github.com/isabelleysseric)
 - Valdez Fritz Essoh
 - Olivier Flamand
@@ -64,44 +64,44 @@
 <br/>
 
 
-## Resume
+## Abstract
 
-<p align="justify">BirdCLEF 2021, concours Kaggle est une compétition Kaggle[1] qui a pour but de classifier des chants d’oiseaux par espèce. Cette tâche est très complexe en raison des enregistrements très bruités. Nous proposons d’extraire le mel-spectrogramme des fichiers audio et d’utiliser un réseau à couches de convolution afin d’effectuer la classification. Les modèles ResNet semblent les plus prometteurs bien que le pré-entraînement de ces réseaux ne semble pas être bénéfique. Le Resnet 34 obtient une accuracy en test de 52.48%. Ce qui laisse entendre que la tâche est réalisable mais qu’il y a toujours place à amélioration.</p>
+<p align="justify">BirdCLEF 2021 is a Kaggle competition[1] that aims to classify bird songs by species. This task is very complex due to the very noisy recordings. We propose to extract the mel-spectrogram from the audio files and use a convolutional layer network to perform the classification. ResNet models seem the most promising although pre-training these networks does not seem to be beneficial. Resnet 34 obtains a test accuracy of 52.48%. This suggests that the task is feasible but that there is always room for improvement.</p>
 <br/>
 <br/>
 
 
 ## Introduction
 
-### Présentation du problème
+### Problem presentation
 
-<p align="justify">L’identification des cris oiseaux est une tâche complexe qui relève de la classification audio. Pour ce faire il faut normalement passer par deux étapes : 1) détecter les signaux sonores et 2) les classifier. Cette tâche est rarement simple puisque les fichiers audio sont de nature très bruitées en raison des multiples bruits qui ne sont pas en lien avec ce que nous cherchons à classifier.</p>
+<p align="justify">The identification of bird calls is a complex task that falls under audio classification. To do this, it is normally necessary to go through two steps: 1) detect the sound signals and 2) classify them. This task is rarely simple since audio files are very noisy due to multiple noises that are not related to what we are trying to classify.</p>
 <br/>
 
-<p align="justify">Un modèle pouvant reconnaître adéquatement des oiseaux en se basant sur leur cris pourrait être utile afin de localiser les espèces sans avoir à les reconnaître visuellement. Plusieurs oiseaux peuvent être difficiles à observer en raison de leurs multiples techniques de camouflage ce qui motive ce projet de classification audio. En installant des dispositifs de reconnaissance de chants à des endroits clés, il serait possible, par exemple, d’identifier les départs et arrivées des migrations de certains oiseaux ou même de délimiter les territoires que chacune des espèces occupe.</p><br/>
-<br/>
-
-
-### Présentation du dataset
-
-<p align="justify">Le jeu de données contient des fichiers audio pour 397 différentes espèces d’oiseaux. Chaque fichier audio est d’une longueur variable allant de 10 secondes à 2 minutes. Ces enregistrements sont des fichiers avec extension .ogg. De plus, il est à noter que le nombre d’enregistrements n’est pas constant d’espèce en espèce. La classe la plus représentée contient environ 500 enregistrements tandis que la moins représenté en contient seulement une vingtaine. Les enregistrements sont de nature très bruités puisqu’ils sont enregistrés dans l’habitat naturel des espèces. Nous pouvons donc entendre, par exemple, le bruit du vent dans les feuilles.</p>
-<br/>
+<p align="justify">A model that can adequately recognize birds based on their calls could be useful in locating species without having to recognize them visually. Many birds can be difficult to observe due to their multiple camouflage techniques, which motivates this audio classification project. By installing song recognition devices at key locations, it would be possible, for example, to identify the departures and arrivals of the migrations of certain birds or even to delimit the territories that each species occupies.</p><br/>
 <br/>
 
 
-### Différence entre le projet et la compétition
+### Dataset presentation
 
-<p align="justify">L’objectif de la compétition kaggle est de classifier les chants d’oiseaux dans une séquence audio de 10 minutes pour chaque période de 5 secondes contenues dans cette séquence. Nous modifions l’objectif de la compétition afin d’obtenir une tâche de classification plus classique. Nous cherchons donc à identifier le chant d’un oiseau pour une période de 5 secondes seulement. De cette façon, il était plus facile de séparer les données d’entraînement et de test. De plus, cette approche était plus semblable à ce que nous avions vu en cours, nous pouvions donc mettre la grande partie de nos efforts sur l’expérimentation de différentes architectures plutôt que passer une majeure partie du temps sur le traitement des données.</p>
+<p align="justify">The dataset contains audio files for 397 different bird species. Each audio file is of a variable length ranging from 10 seconds to 2 minutes. These recordings are files with the .ogg extension. In addition, it should be noted that the number of recordings is not constant from species to species. The most represented class contains about 500 recordings while the least represented contains only about twenty. The recordings are very noisy in nature since they are recorded in the natural habitat of the species. We can therefore hear, for example, the sound of the wind in the leaves.</p>
 <br/>
 <br/>
 
 
-## Etat de l'art
+### Difference between the project and the competition
 
-<p align="justify">Plusieurs modèles classiques d’apprentissage automatique ont été utilisés afin d’attaquer la tâche de la classification audio. Par exemple, les machines à vecteurs de support ont été utilisées pour différencier entre deux accents anglais[2] et dans un autre cas pour classifier un enregistrement selon 8 émotions différentes[3]. Cependant, puisque nous cherchons à utiliser l’apprentissage profond afin de résoudre le problème de la classification des chants d’oiseaux, nous nous tournerons davantage vers ces méthodes.</p>
+<p align="justify">The goal of the Kaggle competition is to classify bird songs in a 10-minute audio sequence for each 5-second period contained in this sequence. We modify the goal of the competition to obtain a more classical classification task. We therefore aim to identify a bird song for a period of 5 seconds only. This way, it was easier to separate the training and test data. In addition, this approach was more similar to what we had seen in class, so we could put most of our efforts into experimenting with different architectures rather than spending a major part of the time on data processing.</p>
+<br/>
 <br/>
 
-<p align="justify">Plusieurs auteurs recommandent l’utilisation de réseaux profond à couches de convolutions. L’utilisation de ces réseaux est cependant principalement réservée aux tâches de classification d’images. C’est pourquoi l’extraction de spectrogram à partir des enregistrements est utilisée par plusieurs auteurs. Par exemple, l’utilisation des spectrograms est utilisé afin d’identifier l’instrument principal d’une séquence musicale[4] ou bien lors de la reconnaissance vocale[5].</p>
+
+## State of the art
+
+<p align="justify">Several classical machine learning models have been used to tackle the task of audio classification. For example, support vector machines have been used to differentiate between two English accents[2] and in another case to classify a recording according to 8 different emotions[3]. However, since we are looking to use deep learning to solve the problem of classifying birdsongs, we will turn more towards these methods.</p>
+<br/>
+
+<p align="justify">Several authors recommend the use of deep networks with convolutional layers. The use of these networks is however mainly reserved for image classification tasks. This is why spectrogram extraction from recordings is used by several authors. For example, the use of spectrograms is used to identify the main instrument of a musical sequence[4] or during voice recognition[5].</p>
 <br/>
 <br/>
 
@@ -109,50 +109,50 @@
 ## Discussion
 
 
-### Discussion des résultats
+### Discussion of results
 
-<p align="justify">Nous avons testé plusieurs modèles de ResNet (18 et 34) pour constater que nous avions de meilleurs résultats avec ResNet 34. Les modèles plus grands comme ResNet 50 ou 100 n’ont pas pu être testé car le Kaggle notebook ne nous permettait pas d’allouer assez de mémoire pour les entraîner. Nous aurions possiblement de légèrement meilleurs résultats en utilisant les architectures plus profondes.</p>
+<p align="justify">We tested several ResNet models (18 and 34) to find that we had better results with ResNet 34. Larger models like ResNet 50 or 100 could not be tested because the Kaggle notebook did not allow us to allocate enough memory to train them. We could possibly have slightly better results using deeper architectures.</p>
 <br/>
 
 <p align="center">
   <img src="https://github.com/isabelleysseric/Birds-identification/blob/main/images/bird-discussion.png" /><br/>
-  Table 1: Tableau récapitulatif des différentes architectures testées<br/>
+  Table 1: Summary table of the different architectures tested<br/>
 </p>  
 <br/>
 
-<p align="justify">Les tests sur l’architecture VGG 11 ont été faits avec les mêmes hyperparamètres que ceux utilisés pour le ResNet 34, mais les résultats sont très décevants. L’ accuracy en entraînement et validation reste en dessous de 1%. Ce qui indique qu’il y a probablement un problème d’initialisation du réseau qui l’empêche d’apprendre le jeu de données d’entraînement. La deuxième expérimentation qui n’a pas très bien fonctionné est l’utilisation du masque ayant pour but de binariser nos images. En utilisant plusieurs seuils différents, peut-être que nous aurions été capable d’obtenir de meilleurs résultats avec cette approche.</p><br/>
+<p align="justify">The tests on the VGG 11 architecture were done with the same hyperparameters as those used for ResNet 34, but the results are very disappointing. The accuracy in training and validation remains below 1%. This indicates that there is probably a problem initializing the network that prevents it from learning the training dataset. The second experiment that did not work very well is the use of the mask to binarize our images. By using several different thresholds, maybe we would have been able to get better results with this approach.</p><br/>
 
-<p align="justify">Nous pouvons aussi conclure que l’utilisation des réseaux pré-entrainés n’était pas utile pour notre tâche de classification. La nature très différentes de nos images avec celles de la base de données ImageNet sont d’après nous la cause principale qui explique pourquoi cette approche donne de mauvais résultats.</p>
+<p align="justify">We can also conclude that using pre-trained networks was not useful for our classification task. The very different nature of our images with those of the ImageNet database are in our opinion the main cause that explains why this approach gives bad results.</p>
 <br/>
 
-<p align="justify">Les différentes techniques visant à réduire le surapprentissage (early stopping, dropout et taux d’apprentissage adaptatif) semblent améliorer nos résultats sur l’ensemble de test. Le ResNet 34, entraîné sans ces techniques, obtient une accuracy en test de 49.33% versus 52.48% avec l’entraînement utilisant ces techniques.</p>
+<p align="justify">The different techniques aimed at reducing overfitting (early stopping, dropout and adaptive learning rate) seem to improve our results on the test set. ResNet 34, trained without these techniques, obtains a test accuracy of 49.33% versus 52.48% with training using these techniques.</p>
 <br/>
 <br/>
 
 
-### Améliorations possibles
+### Possible improvements
 
-<p align="justify">La première amélioration qu’il serait possible d’implémenter est d’extraire le mel-spectogram des fichiers audio en version couleur plutôt qu’en teintes de gris. Ceci produirait probablement un meilleur contraste entre les signaux d’intérêt et le bruit contenu dans les images, ce qui permettrait aux réseaux de mieux classifier les données.</p>
+<p align="justify">The first improvement that could be implemented is to extract the mel-spectrogram of the audio files in color version rather than in grayscale. This would probably produce a better contrast between the signals of interest and the noise contained in the images, which would allow the networks to better classify the data.</p>
 <br/>
 
-<p align="justify">Afin de régler le problème de débalancement des classes, il serait possible d’extraire plus de 3 mel-spectrogram par fichier audio pour les classes sous-représentés et de n’en extraire 3 pour les classes avec une grande quantité d’enregistrement. Nous pourrions aussi utiliser une autre métrique que l’accuracy afin de comparer nos modèles. Comme nous avons un très grand nombre de classes, le top-k accuracy ou le score F1 pourraient être appropriés.</p>
+<p align="justify">In order to solve the class imbalance problem, it would be possible to extract more than 3 mel-spectrograms per audio file for underrepresented classes and to extract only 3 for classes with a large amount of recording. We could also use another metric than the accuracy to compare our models. Since we have a very large number of classes, top-k accuracy or F1 score could be appropriate.</p>
 <br/>
 
-<p align="justify">L’utilisation de plusieurs réseaux avec différentes architectures et effectuer un vote de majorité pour obtenir la prédiction finale pourrait aussi être une façon d’obtenir de meilleures performances.</p>
+<p align="justify">Using multiple networks with different architectures and performing a majority vote to obtain the final prediction could also be a way to achieve better performance.</p>
 <br/>
 <br/>
 
 
 ## Conclusion
 
-<p align="justify">Bien que la tâche de classifier les chants d’oiseaux n’est pas un problème simple à résoudre, le modèle le plus performant obtient une accuracy de 52.48% sur l’ensemble de test. Ceci peut sembler faible, mais puisque les données sont très bruitées et que le nombre de classe est très élevé, nous considérons ces performances comme raisonnables. En ayant accès à des ressources de calcul plus performantes et en implémentant différentes architectures plus profondes, nous pourrions probablement obtenir de meilleurs résultats. Nous croyons cependant qu’une extraction couleur et un traitement des images plus sophistiqué nous donneraient les meilleurs gains de performances.</p>
+<p align="justify">Although the task of classifying bird songs is not a simple problem to solve, the best performing model achieves an accuracy of 52.48% on the test set. This may seem low, but since the data is very noisy and the number of classes is very high, we consider this performance to be reasonable. By having access to more powerful computing resources and implementing different deeper architectures, we could probably achieve better results. However, we believe that color extraction and more sophisticated image processing would give us the greatest performance gains.</p>
 <br/>
 <br/>
 
 
 ## References
 
-<p align="justify">[1] Lien du concour Kaggle organisé par le Laboratoire d’ornithologie de Cornell: <a href="https://www.kaggle.com/c/birdclef-2021" target="_blank">birdclef-2021</a></p>
+<p align="justify">[1] Link to the Kaggle competition organized by the Cornell Ornithology Laboratory: <a href="https://www.kaggle.com/c/birdclef-2021" target="_blank">birdclef-2021</a></p>
 <br/>
 
 <p align="justify">[2] Pedersen C, Diederich J (2007) Accent classification using support vector machines. In: Annual IEEE/ACIS, international conference on computer and information science, pp 444–449.</p>
@@ -167,8 +167,8 @@
 <p align="justify">[5] 5Hannun AY, Case C, Casper J, Catanzaro B, Diamos G, Elsen E, Prenger R, Satheesh S, Sengupta S, Coates A, Ng AY (2014) Deep speech: scaling up end-to-end speech recognition.</p>
 <br/>
 
-<p align="justify">[6] Article ”Understanding the Mel Spectrogram” de Leland Roberts, écrit le 5 mars 2020, sur le site Medium.com. <br/>
-Lien: <a href="https://medium.com/analytics-vidhya/understanding-the-mel-spectrogram-fca2afa2ce53" target="_blank">Understanding the Mel Spectrogram</a></p>
+<p align="justify">[6] Article ”Understanding the Mel Spectrogram” from Leland Roberts, written on March 5, 2020, on the Medium.com website. <br/>
+Link: <a href="https://medium.com/analytics-vidhya/understanding-the-mel-spectrogram-fca2afa2ce53" target="_blank">Understanding the Mel Spectrogram</a></p>
 <br/>
 <br/>
 <br/>
