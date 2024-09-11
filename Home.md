@@ -167,7 +167,7 @@
 <p align="justify">[5] 5Hannun AY, Case C, Casper J, Catanzaro B, Diamos G, Elsen E, Prenger R, Satheesh S, Sengupta S, Coates A, Ng AY (2014) [Deep speech: scaling up end-to-end speech recognition](https://arxiv.org/abs/1412.5567).</p>
 <br/>
 
-<p align="justify">[6] Article ”Understanding the Mel Spectrogram” from Leland Roberts, written on March 5, 2020, on the Medium.com website. <br/>
+<p align="justify">[6] Article <a href="https://medium.com/analytics-vidhya/understanding-the-mel-spectrogram-fca2afa2ce53" target="_blank">Understanding the Mel Spectrogram</a> from Leland Roberts, written on March 5, 2020, on the Medium.com website. <br/>
 Link: <a href="https://medium.com/analytics-vidhya/understanding-the-mel-spectrogram-fca2afa2ce53" target="_blank">Understanding the Mel Spectrogram</a></p>
 <br/>
 <br/>
