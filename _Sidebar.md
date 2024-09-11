@@ -20,7 +20,7 @@
 
 **Dossiers**
 
-* [Approche](https://github.com/isabelleysseric/Birdcall-identification/wiki/Approche)
-* [Methodologie](https://github.com/isabelleysseric/Birdcall-identification/wiki/Methodologie)
-* [Experimentation](https://github.com/isabelleysseric/Birdcall-identification/wiki/Experimentation)
-
+* [Approach](https://github.com/isabelleysseric/Birdcall-identification/wiki/Approach)
+* [Methodology](https://github.com/isabelleysseric/Birdcall-identification/wiki/Methodology)
+* [Experimentation](https://github.com/isabelleysseric/Birdcall-identification/wiki/Experimentation)  
+<br>
